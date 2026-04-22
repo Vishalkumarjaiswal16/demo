@@ -1,0 +1,14 @@
+[project]
+name = "customer-sale-experiment"
+version = "0.1.0"
+description = "SQLite experiment covering a Customer-Sale schema with 10 progressive database tasks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+run = "main:main"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
